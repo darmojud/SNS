@@ -1,0 +1,2 @@
+pip3 install AES
+pip3 install pycryptodome
