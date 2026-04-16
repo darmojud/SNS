@@ -1,11 +1,5 @@
 # SQL Injection Attack and Defense - Lab 5
 
-## Team Members
-
-- **Member A**: Setup & Insecure App Development (Phase 1)
-- **Member B**: Offensive Security - Attack Implementation (Phase 2)
-- **Member C**: Defensive Security - Secure App & Documentation (Phase 3)
-
 ## Project Overview
 
 This project demonstrates SQL injection vulnerabilities and their mitigation techniques through two web applications:
@@ -78,12 +72,12 @@ lab5/
 │   ├── authentication.php     # Vulnerable authentication logic
 │   ├── connection.php         # Database connection
 │   └── style.css              # Styling
-├── secure_app/                # Phase 3: Secure application (TBD)
+├── secure_app/                # Phase 3: Secure application 
 │   ├── index.php
 │   ├── authentication.php
 │   └── connection.php
-├── Screenshots/               # Attack demonstrations (TBD)
-└── SECURITY.md               # Security documentation (TBD)
+├── Screenshots/               # Attack demonstrations 
+└── SECURITY.md               # Security documentation 
 ```
 
 ---
@@ -153,57 +147,3 @@ The vulnerable application contains the following intentional security flaws:
 4. **Expected Result**: Login failed message
 
 ---
-
-## Next Steps
-
-### Phase 2: Offensive Security (Member B)
-
-- [ ] Authentication bypass attacks
-- [ ] UNION-based SQL injection
-- [ ] Blind SQL injection
-- [ ] Database modification attacks
-- [ ] Screenshot documentation
-
-### Phase 3: Defensive Security (Member C)
-
-- [ ] Implement prepared statements
-- [ ] Add password hashing
-- [ ] Input validation
-- [ ] Error suppression
-- [ ] Create SECURITY.md documentation
-
----
-
-## Important Notes
-
-**WARNING**: This application is intentionally vulnerable and should NEVER be deployed in a production environment.
-
-**Educational Purpose**: This project is for learning about SQL injection vulnerabilities and their prevention.
-
-**No Copying**: Ensure all code is original. Duplicate submissions result in zero marks for both parties.
-
----
-
-## Resources
-
-- [OWASP SQL Injection](https://owasp.org/www-community/attacks/SQL_Injection)
-- [PHP Prepared Statements](https://www.php.net/manual/en/mysqli.quickstart.prepared-statements.php)
-- [SQL Injection Prevention Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/SQL_Injection_Prevention_Cheat_Sheet.html)
-
----
-
-## Submission Checklist
-
-- [X] Database setup script
-- [X] vulnerable_app/ directory with all files
-- [X] Normal login functionality working
-- [ ] Attack demonstrations (Phase 2)
-- [ ] secure_app/ directory (Phase 3)
-- [ ] Screenshots/ directory
-- [ ] SECURITY.md documentation
-- [ ] Final .zip file
-
----
-
-**Last Updated**: Phase 1 Complete
-**Status**: Ready for Phase 2 (Attack Implementation)
